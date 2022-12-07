@@ -44,5 +44,13 @@
 
 ## 5、考点、习题
 
+###   mysql 大小写处理：
+   
+    无法建立同名(大小写不同)的表
+    无法建立主键同名(大小写不同)的数据
+    搜索时默认不区分大小写，搜索 "aa" 可以同时搜索到 "AA"
+    需要严格区分大小写应该加 binary： eg. SELECT * FROM pair_pair WHERE BINARY pm2_status='stopP';
+    包含与严格区分大小写结合：  SELECT * FROM pair_pair WHERE BINARY pm2_status LIKE "%topP%";
+
 ## 6、个人思考解读
 
