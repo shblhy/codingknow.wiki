@@ -24,9 +24,13 @@
 
   
    3.1 开发规范:https://blog.csdn.net/shida219/article/details/112760219
+
    3.2 Mysql性能优化 https://blog.csdn.net/m0_52789121/article/details/124776827
+
    3.3 Mysql集群 https://blog.csdn.net/qq_41296669/article/details/124460465
+
    3.4 mysql索引类型 https://blog.csdn.net/Ghost_hell/article/details/119822128
+
    3.5 主从延迟处理 https://blog.csdn.net/yao583224426/article/details/122217533 忍受大法 数据库同步写方案 选择性强制读主 中间件选择路由法 缓存路由大法
 
 ## 4、系统性的书籍、理论知识
